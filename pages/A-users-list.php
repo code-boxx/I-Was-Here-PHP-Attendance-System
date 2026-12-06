@@ -6,7 +6,7 @@ $users = $_CORE->autoCall("Users", "getAll");
 if (is_array($users)) { foreach ($users as $id=>$u) { ?>
 <div class="d-flex align-items-center border p-2">
   <div class="flex-grow-1">
-    <strong><?=$u["user_name"]?></strong><br>
+    <strong><?=htmlspecialchars($u["user_name"])?></strong><br>
     <small><?=USR_LVL[$u["user_level"]]?></small><br>
     <small><?=$u["user_email"]?></small>
   </div>

@@ -9,7 +9,7 @@ if ($edit) { $user = $_CORE->autoCall("Users", "get"); }
   <div class="bg-white border p-4 my-3">
     <input type="hidden" id="user_id" value="<?=isset($user)?$user["user_id"]:""?>">
     <div class="form-floating mb-4">
-      <input type="text" class="form-control" id="user_name" required value="<?=isset($user)?$user["user_name"]:""?>">
+      <input type="text" class="form-control" id="user_name" required value="<?=isset($user)?htmlspecialchars($user["user_name"]):""?>">
       <label>User Name</label>
     </div>
 
