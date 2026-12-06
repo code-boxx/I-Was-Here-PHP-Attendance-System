@@ -103,7 +103,7 @@
               <div class="text-white ico icon-user p-2" role="button" data-bs-toggle="dropdown"></div>
               <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
                 <li class="dropdown-header">
-                  <?=$_SESSION["user"]["user_name"]?><br>
+                  <?=htmlspecialchars($_SESSION["user"]["user_name"])?><br>
                   <?=$_SESSION["user"]["user_email"]?>
                 </li>
                 <li><a class="dropdown-item" href="<?=HOST_BASE?>myaccount">

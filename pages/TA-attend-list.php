@@ -6,7 +6,7 @@ $students = $_CORE->autoCall("Attend", "getStudents");
 if (is_array($students)) { foreach ($students as $id=>$s) { ?>
 <div class="d-flex align-items-stretch border p-2">
   <div class="flex-grow-1">
-    <strong><?=$s["user_name"]?> | <?=$s["user_email"]?></strong>
+    <strong><?=htmlspecialchars($s["user_name"])?> | <?=$s["user_email"]?></strong>
     <input type="hidden" class="att-i" value="<?=$id?>">
     <input id="att-n<?=$id?>" type="text" class="form-control mt-2" placeholder="Notes, if any."
            value="<?=$s["a_notes"]?$s["a_notes"]:""?>">
